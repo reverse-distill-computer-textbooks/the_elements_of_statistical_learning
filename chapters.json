@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1 · Predicting versus describing",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2 · From observations to a rule",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3 · Regression with linear predictors",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4 · Linear decision boundaries",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5 · Basis functions and controlled flexibility",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6 · Local fitting with kernels",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7 · Measuring and selecting prediction rules",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8 · Inference, latent variables and averaging",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9 · Additive structure, tree partitions and mixtures",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10 · Boosting as an additive fit",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11 · Neural predictors and learned projections",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "12 · Margin methods and flexible discriminants",
+    "file": "docs/12.md"
+  },
+  {
+    "title": "13 · Learning from prototypes and neighbors",
+    "file": "docs/13.md"
+  },
+  {
+    "title": "14 · Finding structure without labels",
+    "file": "docs/14.md"
+  },
+  {
+    "title": "Sources and edition notes",
+    "file": "docs/references.md"
+  }
+]

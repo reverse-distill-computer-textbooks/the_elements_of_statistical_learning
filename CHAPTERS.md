@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1 · Predicting versus describing](docs/01.md)
+- [2 · From observations to a rule](docs/02.md)
+- [3 · Regression with linear predictors](docs/03.md)
+- [4 · Linear decision boundaries](docs/04.md)
+- [5 · Basis functions and controlled flexibility](docs/05.md)
+- [6 · Local fitting with kernels](docs/06.md)
+- [7 · Measuring and selecting prediction rules](docs/07.md)
+- [8 · Inference, latent variables and averaging](docs/08.md)
+- [9 · Additive structure, tree partitions and mixtures](docs/09.md)
+- [10 · Boosting as an additive fit](docs/10.md)
+- [11 · Neural predictors and learned projections](docs/11.md)
+- [12 · Margin methods and flexible discriminants](docs/12.md)
+- [13 · Learning from prototypes and neighbors](docs/13.md)
+- [14 · Finding structure without labels](docs/14.md)
+- [Sources and edition notes](docs/references.md)
